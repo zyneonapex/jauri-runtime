@@ -1,0 +1,26 @@
+# Build output
+target/
+build/
+out/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+*.classpath
+*.factorypath
+*.prefs
+*.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local tooling
+.claude/settings.local.json
+
+# Scratch work: scripts, logs, harnesses (never committed)
+dev-work/

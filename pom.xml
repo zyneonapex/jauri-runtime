@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.zyneonstudios.apex</groupId>
+  <artifactId>jauri-runtime-parent</artifactId>
+  <version>0.1.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+  <name>jauri-runtime-parent</name>
+  <description>Optional runtime modules for Jauri applications</description>
+  <url>https://github.com/zyneonapex/jauri-runtime</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/license/mit</url>
+    </license>
+  </licenses>
+
+  <properties>
+    <maven.compiler.release>25</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <jauri.webview.version>0.45</jauri.webview.version>
+  </properties>
+
+  <modules>
+    <module>jauri-ipc</module>
+    <module>jauri-assets</module>
+    <module>jauri-instance</module>
+    <module>jauri-updater</module>
+  </modules>
+
+  <repositories>
+    <repository>
+      <id>zyneonapex-snapshots</id>
+      <name>Zyneon Apex Maven repository</name>
+      <url>https://maven.zyneonstudios.com/snapshots</url>
+    </repository>
+  </repositories>
+
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>com.zyneonstudios.apex</groupId>
+        <artifactId>jauri-webview</artifactId>
+        <version>${jauri.webview.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.junit.jupiter</groupId>
+        <artifactId>junit-jupiter</artifactId>
+        <version>5.14.3</version>
+        <scope>test</scope>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+</project>
