@@ -10,7 +10,7 @@ module is its own artifact, an app takes only what it uses.
 | `jauri-instance` | one running instance per data directory, hands a second start over to the first |
 | `jauri-updater` | update channels, checksums, installer start |
 
-**Status:** skeleton. The modules are extracted from the NEX App step by step.
+**Status:** skeleton. The modules are extracted from the NEX App step by step. See [ROADMAP.md](ROADMAP.md).
 
 ## Coordinates
 
